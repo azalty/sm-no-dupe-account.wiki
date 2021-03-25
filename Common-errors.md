@@ -7,6 +7,8 @@ If you already set up a correct SteamAPI key:
 * Something weird is going on, and I have no idea why, might be a bug. I probably won't be able to help :(\
 As it might be a bug, you should report it [here](https://github.com/azalty/sm-no-dupe-account/issues)
 
+_Warning: NEVER SHARE YOUR STEAMAPI KEY!_
+
 ### My VPN web requests are failing!
 Make sure you're not blocking requests to `blackbox.ipinfo.app`. The website might be down too.
 
