@@ -24,7 +24,7 @@ If you don't plan on sharing this database between servers, or don't need to acc
 There was an error while trying to send a request to the database. Check your logs, sadly I'm not a DB specialist, it might be a simple connection problem or this plugin's fault. If you believe it's the plugin's fault, please [create an issue](https://github.com/azalty/sm-no-dupe-account/issues).
 
 ### This plugin lags my server!!!11!1!
-Unless your server runs on a potato, it's impact should be near zero. But as always, if you have hundreds of plugin, your server will get slower, for sure.\
+Unless your server runs on a potato, it's impact should be near zero. But as always, if you have hundreds of plugins, your server will get slower, for sure.\
 We do asynchronous SQL queries, which prevents the server from freezing, especially if you use a distant SQL database, such as a MySQL one.\
 If you DO believe it's because of this plugin, and you've done testing to prove this point, please [create an issue](https://github.com/azalty/sm-no-dupe-account/issues), as security and performance are my main concerns.\
 This plugin is, at least for me, optimized.
