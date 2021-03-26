@@ -6,4 +6,8 @@
 
 * **[Common errors](https://github.com/azalty/sm-no-dupe-account/wiki/Common-errors)**
 
-* **WIP...**
+***
+
+#### Advanced
+
+* **[How the database works](https://github.com/azalty/sm-no-dupe-account/wiki/How-the-database-works)**
