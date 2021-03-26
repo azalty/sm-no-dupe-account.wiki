@@ -16,7 +16,7 @@ Make sure you're not blocking requests to `blackbox.ipinfo.app`. The website mig
 Please read [What's a check?](https://github.com/azalty/sm-no-dupe-account/wiki/FAQ#whats-a-check) as well as [What if I don't want any check?](https://github.com/azalty/sm-no-dupe-account/wiki/FAQ#what-if-i-dont-want-any-check)\
 Check your config, else, report this [here](https://github.com/azalty/sm-no-dupe-account/issues)
 
-### I am getting an error with 'The database doesn't work, check your logs'
+### I am getting an error with 'The database doesn't work: Database failure:'
 Your database details in `configs/databases.cfg` are wrong, or we couldn't connect to it for some reason.\
 If you don't plan on sharing this database between servers, or don't need to access it from elsewhere, you should use an SQLite one instead. It'll be faster (and you don't need to setup it!).
 
