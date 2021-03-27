@@ -15,7 +15,7 @@ Status list:\
 2 = Checked and should be updated\
 3 = Checked and doesn't exist
 
-Stored values: `playtime, steamlevel, steamage, csgolevel, csgocoin`
+Stored values: `steamid, csgo_level, csgo_coin, prime, csgo_playtime, steam_level, steam_age, last_check`
 
 ### Status 1
 Don't do web requests, use stored values.\
