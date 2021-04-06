@@ -6,6 +6,8 @@
 
 * **[Common errors](https://github.com/azalty/sm-no-dupe-account/wiki/Common-errors)**
 
+* **[VPNs and false positives](https://github.com/azalty/sm-no-dupe-account/wiki/VPNs-and-false-positives)**
+
 ***
 
 #### Advanced
