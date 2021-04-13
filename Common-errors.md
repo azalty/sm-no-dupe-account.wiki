@@ -28,3 +28,9 @@ Unless your server runs on a potato, it's impact should be near zero. But as alw
 We do asynchronous SQL queries, which prevents the server from freezing, especially if you use a distant SQL database, such as a MySQL one.\
 If you DO believe it's because of this plugin, and you've done testing to prove this point, please [create an issue](https://github.com/azalty/sm-no-dupe-account/issues), as security and performance are my main concerns.\
 This plugin is, at least for me, optimized.
+
+### Plugin approves me even though I set a minimum playtime requirement and I have private playtime!
+The Steam API uses an Api Key linked to a steam account.\
+If this key is bound to your steam account, it will always find your playtime details, since it is your own account!\
+It will also find your friends' playtime details if they set it to friends only.\
+-> the key you use will have the same permissions as the account that created it
