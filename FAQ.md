@@ -14,7 +14,7 @@ _Warning: having only 1 check isn't recommended as it will pretty much work as '
 ### What are the recommended settings?
 It's really up to you, but the default one should let 95% of people enter, while blocking (temporarily) new/shady accounts.
 
-### How do I restrict access to the !nda command? How do I do to hide NDA chat messages to specific admins?
+### How do I restrict access to the !nda command? How do I hide NDA chat messages from specific admins?
 Go to `sourcemod/configs/admin_overrides.cfg` and add `"sm_nda" "enter_your_flag_here"` (where enter_your_flag_here is the letter of the permission you need to have to access the command and see the messages)
 
 Default flag: ADMFLAG_BAN (flag "d")
