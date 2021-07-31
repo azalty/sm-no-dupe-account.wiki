@@ -25,8 +25,8 @@ There could be multiple reasons:
 
 ### Final note
 
-I, as a person, would not recommend you to block VPNs because of potential false positives as well as prevent some potential non-malicous people from joining your server just because they care about their privacy (there could be a lot of legit reasons someone wants to hide their IP).\
-You should only do it as a last resort if someone is repeatedly annoying you, but do know there are multiple ways to change your IP without using a VPN. (but it'll probably stop them for a while though, since harassing like that is really stupid imo)
+I, as a person, would not recommend you to block VPNs because of potential false positives. It could also prevent some potential non-malicious people from joining your server just because they care about their privacy (there could be a lot of legit reasons someone wants to hide their IP).\
+You should only do it as a last resort if someone is repeatedly annoying you (ban evading..), but do know there are multiple ways to change your IP without using a VPN. (but it'll probably stop them for a while though, since harassing like that is really stupid imo)
 
 Of course, this is only my opinion, and I totally respect yours if it is different. Feel free to do whatever you want, your server, your rules 😃
 
