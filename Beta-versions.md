@@ -11,6 +11,11 @@ If the latest release is a beta one, it'll contain the beta one**
 
 Older beta versions are harder to find and download. You shouldn't bother with that, and you should [create an issue](https://github.com/azalty/sm-no-dupe-account/issues/new/choose) if you need help or if you want to report a bug.
 
+1. [Download the latest beta version (if available)](https://github.com/azalty/sm-no-dupe-account/archive/refs/heads/main.zip)
+2. Open sm-no-dupe-account-main
+3. Merge all the folders along with their content inside `addons/sourcemod/`, except the `.github` folder.
+4. Ignore every other file (LICENSE, README.md)
+
 ## Warnings about beta versions
 Downsides:
 - Could contain some developer logging
