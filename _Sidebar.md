@@ -1,5 +1,7 @@
 ## Wiki
 
+* **[Downloading and updating](https://github.com/azalty/sm-no-dupe-account/wiki/Downloading-and-updating)**
+
 * **[Database guide](https://github.com/azalty/sm-no-dupe-account/wiki/Database-guide)**
 
 * **[FAQ](https://github.com/azalty/sm-no-dupe-account/wiki/FAQ)**
