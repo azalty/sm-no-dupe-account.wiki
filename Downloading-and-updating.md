@@ -28,3 +28,5 @@ Just follow those instructions:
 - If any new cvar have been added, back up your `cfg/sourcemod/no_dupe_account.cfg` file by renaming it like `no_dupe_account.old.cfg`. Cvars' syntax and the meaning of their values can change to between updates. I recommand using a text editor that allows comparisons between two files (Notepad++ with the [Compare plugin](https://github.com/pnedev/compare-plugin) for example).
 - If NDA is already started, reload it. If not, load it (check the commands in the Download instructions). NDA supports late-loading (loading mid-game, without restarting the server or changing map)
 - If you backed up your cfg/ config file, edit the new one that have just been created. Help yourself with your old config file. After editting this config file, reload the plugin again.
+
+To update to a Beta version, check the [Beta versions wiki page](https://github.com/azalty/sm-no-dupe-account/wiki/Beta-versions)
