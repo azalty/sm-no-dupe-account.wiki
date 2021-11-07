@@ -1,0 +1,37 @@
+Beta versions are versions that are not officially out and marked as **"stable"**.
+
+## Where do I find them?
+They can be found and downloaded in the "main" branch of the repository: https://github.com/azalty/sm-no-dupe-account
+
+You can download the beta version by clicking here: https://github.com/azalty/sm-no-dupe-account/archive/refs/heads/main.zip (or the green "Code" button -> Download ZIP)
+
+**The main branch will always contain the latest release, stable or beta:\
+If the latest release is a stable one, it'll be the same as downloading it from [the releases page](https://github.com/azalty/sm-no-dupe-account/releases)\
+If the latest release is a beta one, it'll contain the beta one**
+
+Older beta versions are harder to find and download. You shouldn't bother with that, and you should [create an issue](https://github.com/azalty/sm-no-dupe-account/issues/new/choose) if you need help or if you want to report a bug.
+
+## Warnings about beta versions
+Downsides:
+- Could contain some developer logging
+- Could have bugs
+- Less tested than stable versions
+
+Advantages:
+- Often contain fixes for previous bugs that are still present in "stable" releases, or more logging to help solving those bugs
+- Could have new features that aren't released yet
+
+We try to avoid bugs in the beta versions too, but not as much as stable versions.\
+Some beta versions might be pushed without being tested before.
+
+## Should I switch to a beta version?
+If you're happy with your current stable version, no.
+
+However, if a bug you have is fixed in the latest beta version (check [Issues](https://github.com/azalty/sm-no-dupe-account/issues)) or if a new feature you really want is in the beta, you can switch to it.
+
+Try to take some time to see if the beta version is currently pretty stable, and be aware that bugs might be present!\
+Please always try to report bugs you find.
+
+## Thanks!
+Thanks to everyone that uses beta versions and that give feedback about it!\
+It helps me to develop NDA even more with new features and bug fixes!
