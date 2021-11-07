@@ -14,9 +14,11 @@ Older beta versions are harder to find and download. You shouldn't bother with t
 ## Installation instructions
 1. [Download the latest beta version (if available)](https://github.com/azalty/sm-no-dupe-account/archive/refs/heads/main.zip)
 2. Open sm-no-dupe-account-main
-3. Merge all the folders along with their content inside `addons/sourcemod/`, except the `.github` folder.
+3. Merge all the folders along with their content inside `addons/sourcemod/`, except the `.github` folder. Manually edit your config file inside the `configs` folder instead of merging it if you want to keep your config (in case it changed).
 4. Ignore every other file (LICENSE, README.md)
-5. If NDA is already started, reload it. If not, load it. NDA supports late-loading (loading mid-game, without restarting the server or changing map)
+5. If any new cvar have been added, back up your `cfg/sourcemod/no_dupe_account.cfg` file by renaming it like `no_dupe_account.old.cfg`. Follow the next instructions after that.
+6. If NDA is already started, reload it. If not, load it. NDA supports late-loading (loading mid-game, without restarting the server or changing map)
+7. If you backed up your cfg/ config file, edit the new one that have just been created. Help yourself with your old config file. After editting this config file, reload the plugin again.
 
 Commands:
 - Reload from the server's console: `sm plugins reload no_dupe_account`
