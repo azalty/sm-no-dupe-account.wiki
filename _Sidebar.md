@@ -8,7 +8,9 @@
 
 * **[VPNs and false positives](https://github.com/azalty/sm-no-dupe-account/wiki/VPNs-and-false-positives)**
 
-***
+* **[Beta versions](https://github.com/azalty/sm-no-dupe-account/wiki/Beta-versions)**
+
+---
 
 #### Advanced
 
