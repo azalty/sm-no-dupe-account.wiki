@@ -1,6 +1,8 @@
 It's really easy to set up the database, but it could be a little more difficult if you don't know how to do it.
 
-First, if you want:
+First of all, ensure the `nda_database` console variable is set to 1. It is located in `cfg/sourcemod/no_dupe_account.cfg`.
+
+If you want:
 * A fast, easy to setup database that will only be used by one server: I recommend using SQLite, it's a local database, which makes requests faster, but can only be accessed by the server it was created on. It's also a good thing if you change your mind and want to remove this plugin, since you'll only have to delete one file. [Click here to choose SQLite!](https://github.com/azalty/sm-no-dupe-account/wiki/Database-guide#sqlite)
 * A database that will be shared between multiple servers or will be called by other systems: you should use a MySQL database. I hope that you know how to create one, since I don't know! (I'll show you how to add it to sourcemod though) [Click here to choose MySQL!](https://github.com/azalty/sm-no-dupe-account/wiki/Database-guide#mysql)
 
