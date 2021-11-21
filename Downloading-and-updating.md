@@ -12,6 +12,7 @@ This wiki page learns you how to download and update NDA properly.
   * Load from the server's console: `sm plugins load no_dupe_account`
   * Load from your in-game console: `sm_rcon sm plugins load no_dupe_account` (rcon permission required: `m` or `z` flag)
 * Loading the plugin will create another config file. Go to `cfg/sourcemod/no_dupe_account.cfg` and edit the variables. Every info is given inside it. You might also want to [read the FAQ](https://github.com/azalty/sm-no-dupe-account/wiki/FAQ).
+  * You can also edit `cfg/sourcemod/no_dupe_account_advanced.cfg`, but the default values should work fine.
 * [Read the Database guide](https://github.com/azalty/sm-no-dupe-account/wiki/Database-guide) if you want to set-up a database. It is not required, but it allows the plugin to cache your player's values in order to avoid doing a lot of requests. It also allows your players to make their profile private again while still being able to join your server in case you required them to make their profile public.
 * Reload the plugin using these commands:
   * Reload from the server's console: `sm plugins reload no_dupe_account`
@@ -26,6 +27,6 @@ Updating NDA efficiently and without breaking anything can be a little hard too 
 Just follow those instructions:
 - Follow the download instructions as usual, but manually edit your config file inside the `configs` folder instead of merging it if you want to keep your config (in case it changed).
 - If NDA is already started, reload it. If not, load it (check the commands in the Download instructions). NDA supports late-loading (loading mid-game, without restarting the server or changing map)
-- Config your cvars config file `cfg/sourcemod/no_dupe_account.cfg` if any cvar has been added/updated (reload NDA after that if you modified this file).
+- Config your cvars config file `cfg/sourcemod/no_dupe_account.cfg` (and `cfg/sourcemod/no_dupe_account_advanced.cfg` if you want to) if any cvar has been added/updated (reload NDA after that if you modified this file).
 
 To update to a Beta version, check the [Beta versions wiki page](https://github.com/azalty/sm-no-dupe-account/wiki/Beta-versions)
