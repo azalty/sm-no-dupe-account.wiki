@@ -8,7 +8,7 @@ In this plugin, a 'check' works like this:
 Some methods can also be set to 'kick' mode, in this case, if the verification is not passed, the player will be kicked, even if he passed at least 1 check
 
 ### What if I don't want any check?
-Don't setup any 'check' method, and this system won't work.\
+Don't setup any 'check' method, and the check system won't work. (the plugin will still work fine!)\
 _Warning: having only 1 check isn't recommended as it will pretty much work as 'kick' methods, except it will have a different kick message_
 
 ### What are the recommended settings?
