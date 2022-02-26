@@ -2,7 +2,7 @@
 
 `nda_database 1` enables the database system. It will connect to the database config named `no_dupe_account`, see [this guide](https://github.com/azalty/sm-no-dupe-account/wiki/Database-guide) to learn how to set it up.
 
-`nda_database_refresh X` force a total refresh if the last total refresh was done more than X minutes ago for that player.
+`nda_database_refresh X` forces a total refresh if the last total refresh was done more than X minutes ago for that player.
 
 `nda_database_expire X` deletes player data if last total refresh was done more than X days ago.
 
