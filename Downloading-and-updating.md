@@ -6,7 +6,7 @@ This wiki page learns you how to download and update NDA properly.
   * **SteamWorks** (optional-SteamWorks-X.X.X.zip) allows you to make web requests, for example to the Steam API or to the VPN detection API. _It is recommended to download it, as most features of NDA need it. Make sure you don't have it installed already._
   * **DiscordAPI** (optional-DiscordAPI-X.X.X.zip) allows the plugin to send discord webhooks to your discord server, to warn you that someone is using a VPN, or someone is community banned for example (you can configure it in the config file). _It is optional, and you should only really install it if you want discord webhooks._
 * Read the release page to see if there is any instruction or note.
-* Merge all the folders along with their content inside `addons/sourcemod/`, except the `.github` folder.
+* Merge all the folders along with their content inside `addons/sourcemod/`
 * Configure `addons/sourcemod/configs/no_dupe_account.cfg` to your liking. Every info you need is written inside, as well as some examples. If you still need help, [open an Issue](https://github.com/azalty/sm-no-dupe-account/issues/new/choose)!
 * Load the plugin using these commands:
   * Load from the server's console: `sm plugins load no_dupe_account`
